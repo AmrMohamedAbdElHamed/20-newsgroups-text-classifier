@@ -17,6 +17,10 @@ Classifying unstructured text across 20 closely related domains (e.g., `comp.gra
 
 ---
 
+## 📊 Model Evaluation (Confusion Matrix)
+
+![Linear SVM Confusion Matrix](assets/confusion_matrix.png)
+
 ## 📁 Repository Structure
 
 ```text
