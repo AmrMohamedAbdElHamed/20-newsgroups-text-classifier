@@ -1,0 +1,12 @@
+# Virtual environments & IDE
+.venv/
+venv/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw datasets & legacy artifacts (too large for Git)
+data/
+*.tar.gz
+*.docx
